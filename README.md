@@ -4,7 +4,7 @@ This system will help financial administrators detect fraudulent transactions. i
 
 ## Project Structure
 
-'''
+```
 financial-risk-platform/
 ├── .gitignore
 ├── README.md
@@ -26,4 +26,4 @@ financial-risk-platform/
 ├── models/ (contains only .gitkeep)
 └── docs/
 └── DECISIONS.md
-'''
+```
