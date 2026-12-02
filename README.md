@@ -1,9 +1,10 @@
 ### Fraud Detection System
 
-This is a system that helps administrators anad users to detect fraudulent transactions and it also helps by keeping track of credit sales of clients and also explains all its decisions using a Large Language Model
+This system will help financial administrators detect fraudulent transactions. it also predicts credit risks involved in loan applications. It also has an LLM which explains why a transaction has been flagged as fraudulent
 
 ## Project Structure
 
+'''
 financial-risk-platform/
 ├── .gitignore
 ├── README.md
@@ -25,3 +26,4 @@ financial-risk-platform/
 ├── models/ (contains only .gitkeep)
 └── docs/
 └── DECISIONS.md
+'''
